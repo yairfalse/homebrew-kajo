@@ -20,7 +20,9 @@ the first time. Clear the download flag on both:
 xattr -dr com.apple.quarantine /Applications/Kajo.app "$(brew --prefix)/Caskroom/kajo"
 ```
 
-or choose **Open Anyway** in System Settings > Privacy & Security when macOS
-asks. Never choose **Move to Trash**: it deletes the command.
+If you install apps elsewhere with `--appdir`, use that folder instead of
+`/Applications`. Or choose **Open Anyway** in System Settings > Privacy &
+Security when macOS asks. Never choose **Move to Trash**: it deletes the
+command.
 
 The cask is made from `packaging/homebrew/kajo.rb` in the Kajo repository.
