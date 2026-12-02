@@ -13,11 +13,14 @@ trusts Kajo's cask alone, not the whole tap; then install again.
 The cask installs `Kajo.app` and puts `kajo`, `kajo-git` and `kajo-workflow`
 on your `PATH`. It needs macOS 14 or later on Apple silicon.
 
-Kajo is not notarized yet. The first time macOS blocks it, choose **Open
-Anyway** in System Settings > Privacy & Security, or run:
+Kajo is not notarized yet, so macOS blocks the app and its `kajo` commands
+the first time. Clear the download flag on both:
 
 ```sh
-xattr -dr com.apple.quarantine /Applications/Kajo.app
+xattr -dr com.apple.quarantine /Applications/Kajo.app "$(brew --prefix)/Caskroom/kajo"
 ```
+
+or choose **Open Anyway** in System Settings > Privacy & Security when macOS
+asks. Never choose **Move to Trash**: it deletes the command.
 
 The cask is made from `packaging/homebrew/kajo.rb` in the Kajo repository.
