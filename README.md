@@ -4,12 +4,11 @@
 and Linux: your shell first, with native instruments beside it.
 
 ```sh
-brew tap yairfalse/kajo
-brew trust yairfalse/kajo
-brew install --cask kajo
+brew install --cask yairfalse/kajo/kajo
 ```
 
-Homebrew loads a cask from a tap outside its own only once you trust the tap.
+If Homebrew refuses the untrusted tap, `brew trust --cask yairfalse/kajo/kajo`
+trusts Kajo's cask alone, not the whole tap; then install again.
 
 The cask installs `Kajo.app` and puts `kajo`, `kajo-git` and `kajo-workflow`
 on your `PATH`. It needs macOS 14 or later on Apple silicon.
