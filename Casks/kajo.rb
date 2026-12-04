@@ -1,6 +1,6 @@
 cask "kajo" do
-  version "0.1.0"
-  sha256 "207f537e658c8a46b60a0c9b9a6369b3052f2905cbf6bb0ba14213c003462aad"
+  version "0.2.0"
+  sha256 "7da63fc62fd13fa970d07e6bf5866390b47426e940d37661b4a796a1665e4377"
 
   url "https://github.com/yairfalse/kajo/releases/download/v#{version}/kajo-#{version}-macos-arm64.tar.gz"
   name "Kajo"
